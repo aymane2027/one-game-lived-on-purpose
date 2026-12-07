@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="One Game, Lived on Purpose — a 90-day plan for physical growth, emotional resilience, meaning, professional development, and community contribution.">
+<title>One Game, Lived on Purpose — 90-Day Plan</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d2e;--panel2:#172438;--text:#eef4fb;--muted:#a5b4c7;--line:#26364c;--mint:#83e0c1;--blue:#91baff;--amber:#f4c779;--rose:#f0a5b3;--violet:#c5b2ff;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a3150 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);gap:16px}.brand{font-weight:800;letter-spacing:.08em;font-size:.78rem}.brand span{color:var(--mint)}.navlinks{display:flex;gap:20px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:.85rem}.navlinks a:hover{color:var(--text)}
+.hero{padding:76px 0 56px;max-width:850px}.eyebrow{color:var(--mint);text-transform:uppercase;letter-spacing:.19em;font-size:.72rem;font-weight:800}.hero h1{font-size:clamp(2.7rem,7vw,5.8rem);line-height:.99;letter-spacing:-.065em;margin:18px 0 24px;max-width:850px}.hero h1 em{font-style:normal;color:var(--mint)}.lead{font-size:1.13rem;color:#c3d0df;max-width:680px}.dates{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.pill{border:1px solid #3a4b61;background:#142237;padding:8px 13px;border-radius:999px;color:#d7e4f2;font-size:.82rem}
+.intro-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin:0 0 54px}.quote,.statbox{background:linear-gradient(145deg,#17263a,#111b2b);border:1px solid var(--line);border-radius:var(--radius);padding:25px}.quote p{font-size:1.15rem;margin:0}.quote small{display:block;color:var(--muted);margin-top:15px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{background:#101a2a;border:1px solid var(--line);border-radius:16px;padding:17px}.stat strong{display:block;font-size:1.8rem;line-height:1.2;letter-spacing:-.04em}.stat span{font-size:.77rem;color:var(--muted)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:52px 0 20px}.section-head h2{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.045em;margin:0}.section-head p{color:var(--muted);margin:0;max-width:460px;font-size:.9rem}
+.goals{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.goal{background:linear-gradient(155deg,var(--panel),#101a29);border:1px solid var(--line);border-radius:var(--radius);padding:25px;position:relative;overflow:hidden}.goal:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--accent)}.goal.wide{grid-column:1/-1}.goal-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.num{color:var(--accent);font-size:.76rem;font-weight:800;letter-spacing:.13em}.tag{font-size:.7rem;border:1px solid var(--line);color:var(--muted);padding:5px 9px;border-radius:999px}.goal h3{font-size:1.55rem;letter-spacing:-.04em;margin:10px 0 7px}.goal .aim{color:#d5e0ec;margin:0 0 19px;max-width:720px}.targets{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}.target{background:#0c1625;border:1px solid #26364a;border-radius:13px;padding:12px}.target b{display:block;font-size:1.28rem;color:var(--accent);line-height:1.3}.target span{font-size:.76rem;color:var(--muted)}.goal h4{font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:20px 0 8px}.goal ul{padding-left:19px;margin:0;color:#d6e0eb}.goal li{padding:3px 0}.physical{--accent:var(--mint)}.emotional{--accent:var(--rose)}.spiritual{--accent:var(--violet)}.money{--accent:var(--blue)}.enroll{--accent:var(--amber)}
+.note{border:1px dashed #46566c;border-radius:14px;padding:13px 15px;color:var(--muted);font-size:.82rem;margin-top:17px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.phase{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:21px}.phase .phase-no{color:var(--mint);font-size:.72rem;font-weight:800;letter-spacing:.13em}.phase h3{margin:8px 0;font-size:1.12rem}.phase p{color:var(--muted);font-size:.88rem;margin:0}
+.system{display:grid;grid-template-columns:1fr 1fr;gap:16px}.system-card{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:18px}.system-card h3{margin:0 0 10px}.system-card ul{padding-left:20px;margin:0;color:#d2deea}.formula{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#0b1625;border:1px solid var(--line);padding:13px;border-radius:12px;color:var(--mint);text-align:center;margin-top:14px;overflow-wrap:anywhere}
+.closing{margin:60px 0 28px;padding:38px;border-radius:26px;background:linear-gradient(120deg,#173448,#1c2a42 65%,#302a48);border:1px solid #3c5268}.closing h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.1;letter-spacing:-.05em;margin:0 0 12px}.closing p{max-width:720px;color:#d3e0eb;margin:0}.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 35px;color:var(--muted);font-size:.78rem;border-top:1px solid var(--line)}button{background:var(--mint);border:0;color:#0a1920;font-weight:800;padding:10px 15px;border-radius:999px;cursor:pointer;font-size:.8rem}button:hover{filter:brightness(1.08)}
+@media(max-width:760px){.wrap{width:min(100% - 28px,650px)}nav{align-items:flex-start}.navlinks{gap:10px}.navlinks a{font-size:.75rem}.hero{padding:55px 0 40px}.intro-grid,.goals,.system{grid-template-columns:1fr}.goal.wide{grid-column:auto}.timeline{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:8px}.stats{grid-template-columns:repeat(2,1fr)}.closing{padding:27px}}
+@media print{body{background:#fff;color:#152033}.goal,.quote,.statbox,.phase,.system-card,.closing{break-inside:avoid;background:#fff;color:#152033;border-color:#ccd4df}.goal .aim,.goal ul,.system-card ul,.closing p{color:#334155}.navlinks,button{display:none}.wrap{width:100%}.hero{padding-top:30px}.goal{box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="brand">90 DAYS <span>·</span> ONE GAME</div><div class="navlinks"><a href="#goals">The goals</a><a href="#roadmap">Roadmap</a><a href="#system">The system</a></div><button onclick="window.print()">Save / Print</button></nav>
+<header class="hero">
+<div class="eyebrow">A personal commitment · Dec 01, 2026 — Feb 28, 2027</div>
+<h1>One game,<br><em>lived on purpose.</em></h1>
+<p class="lead">Ninety days of intentional growth across five areas of life. Not a race to become someone else — a commitment to show up, learn, contribute, and live with direction.</p>
+<div class="dates"><span class="pill">01 December 2026 — 28 February 2027</span><span class="pill">5 areas · 1 integrated plan</span><span class="pill">Progress over perfection</span></div>
+</header>
+
+<section class="intro-grid">
+<div class="quote"><p>“The point is not to drift through these 90 days. It is to decide what matters, take action, and pay attention to the life being lived along the way.”</p><small>THE PRINCIPLE BEHIND THIS CHALLENGE</small></div>
+<div class="stats">
+<div class="stat"><strong>5</strong><span>areas of growth</span></div><div class="stat"><strong>90</strong><span>days of intention</span></div>
+<div class="stat"><strong>2</strong><span>projects to publish</span></div><div class="stat"><strong>6</strong><span>beginners to encourage</span></div>
+</div>
+</section>
+
+<section id="goals">
+<div class="section-head"><h2>The five commitments</h2><p>Each area has a clear direction, measurable targets, and practical actions. The numbers are guides for consistency, not a measure of personal worth.</p></div>
+<div class="goals">
+<article class="goal physical">
+<div class="goal-top"><span class="num">01 / PHYSICAL</span><span class="tag">Movement · Nutrition · Recovery</span></div>
+<h3>Build a stronger, more capable body.</h3><p class="aim">Become a more complete volleyball player while building consistent mobility, nutrition, and recovery habits.</p>
+<div class="targets"><div class="target"><b>26</b><span>volleyball sessions</span></div><div class="target"><b>39</b><span>mobility sessions</span></div><div class="target"><b>90</b><span>nutrition check-ins</span></div><div class="target"><b>13</b><span>weekly weigh-ins</span></div></div>
+<h4>How I'll work on it</h4><ul><li>Practise serving, passing, setting, spiking, jumping, speed, and coordination.</li><li>Focus mobility on hips, ankles, shoulders, hamstrings, and upper back.</li><li>Build a consistent eating routine and learn a few simple meals.</li><li>Track body weight weekly for awareness — not as a weight-gain target.</li><li>Protect sleep and recovery.</li></ul>
+</article>
+
+<article class="goal emotional">
+<div class="goal-top"><span class="num">02 / EMOTIONAL</span><span class="tag">Self-awareness · Resilience</span></div>
+<h3>Understand myself. Respond with intention.</h3><p class="aim">Strengthen emotional well-being, self-awareness, independent thinking, and the ability to navigate difficult situations.</p>
+<div class="targets"><div class="target"><b>50</b><span>personal reflection sessions</span></div><div class="target"><b>26</b><span>philosophy / psychology sessions</span></div><div class="target"><b>13</b><span>weekly reviews</span></div><div class="target"><b>1</b><span>intentional response at a time</span></div></div>
+<h4>How I'll work on it</h4><ul><li>Reflect on emotions, reactions, assumptions, and behaviour.</li><li>Explore philosophy, psychology, and human behaviour.</li><li>Pause before reacting; separate facts from assumptions.</li><li>Identify what I can control and choose a constructive response.</li><li>Practise listening, communication, and understanding other perspectives.</li></ul>
+<div class="note">Reflection does not need a fixed duration. The focus is meaningful self-understanding, not filling pages.</div>
+</article>
+
+<article class="goal spiritual">
+<div class="goal-top"><span class="num">03 / SPIRITUAL</span><span class="tag">Meaning · Values · Presence</span></div>
+<h3>Explore existence and what makes life meaningful.</h3><p class="aim">Develop a personal philosophy of life through reading, writing, silence, and independent thought.</p>
+<div class="targets"><div class="target"><b>26</b><span>philosophical reading sessions</span></div><div class="target"><b>39</b><span>writing / reflection sessions</span></div><div class="target"><b>10 min</b><span>daily silence</span></div><div class="target"><b>13</b><span>weekly reviews</span></div></div>
+<h4>How I'll work on it</h4><ul><li>Read about existentialism, absurdism, philosophy, and human nature.</li><li>Write down questions, beliefs, contradictions, and changing ideas.</li><li>Spend ten quiet minutes without a phone, music, or distractions.</li><li>Question ideas instead of accepting them automatically.</li><li>Review how my values and understanding evolve.</li></ul>
+<div class="note">A personal, philosophical exploration of meaning and values — not a religious practice.</div>
+</article>
+
+<article class="goal money">
+<div class="goal-top"><span class="num">04 / MONEY · WEALTH · LIBERTY</span><span class="tag">Data Science · Machine Learning</span></div>
+<h3>Turn practical skills into professional freedom.</h3><p class="aim">Strengthen Data Science and Machine Learning skills, build a portfolio, and become more prepared for Data Analyst roles and freelance work.</p>
+<div class="targets"><div class="target"><b>2 hrs</b><span>daily focused practice</span></div><div class="target"><b>180 hrs</b><span>90-day learning target</span></div><div class="target"><b>2</b><span>complete projects</span></div><div class="target"><b>2</b><span>GitHub publications</span></div></div>
+<h4>How I'll work on it</h4><ul><li>Deepen statistics, probability, model evaluation, and validation.</li><li>Practise coding, experimentation, and problem-solving every study day.</li><li>Build one real-world predictive project and one more challenging project.</li><li>Document the problem, process, decisions, results, and limitations.</li><li>Improve the portfolio and practise explaining findings clearly.</li></ul>
+<div class="note">Daily study rhythm: 30 min concepts · 60 min coding · 20 min project work · 10 min notes.</div>
+</article>
+
+<article class="goal enroll wide">
+<div class="goal-top"><span class="num">05 / ENROLLMENT</span><span class="tag">ALX Community · Contribution</span></div>
+<h3>Learn in public. Help someone take their first step.</h3><p class="aim">Contribute actively to the ALX community by sharing what I learn, supporting beginners, and encouraging more people to explore technology.</p>
+<div class="targets"><div class="target"><b>6</b><span>beginners encouraged or supported</span></div><div class="target"><b>12</b><span>meaningful community contributions</span></div><div class="target"><b>13</b><span>weekly participation reviews</span></div></div>
+<h4>How I'll work on it</h4><ul><li>Share useful explanations and lessons through written posts.</li><li>Take part in discussions and exchange experiences.</li><li>Offer peer support, resources, and encouragement to beginners.</li><li>Use presentations or informal teaching to explain concepts I understand.</li><li>Help make technology feel more accessible to people starting from zero.</li></ul>
+<div class="note">I don't need to know everything to help someone. I can share what I genuinely understand while continuing to learn.</div>
+</article>
+</div>
+</section>
+
+<section id="roadmap">
+<div class="section-head"><h2>The 90-day roadmap</h2><p>A simple sequence for the professional-development goal, while the other four areas continue throughout the challenge.</p></div>
+<div class="timeline">
+<div class="phase"><span class="phase-no">DAYS 01–30 · BUILD</span><h3>Strengthen the foundations</h3><p>Review statistics, probability, ML fundamentals, feature engineering, and model evaluation. Practise with small, focused problems.</p></div>
+<div class="phase"><span class="phase-no">DAYS 31–60 · APPLY</span><h3>Complete project one</h3><p>Choose a real-world question, clean and explore the data, build and evaluate models, then publish a clear GitHub project.</p></div>
+<div class="phase"><span class="phase-no">DAYS 61–90 · SHOW</span><h3>Complete project two</h3><p>Tackle a different, more challenging problem. Compare approaches, interpret results, document decisions, and improve the portfolio.</p></div>
+</div>
+</section>
+
+<section id="system">
+<div class="section-head"><h2>The system that keeps it moving</h2><p>Small, honest check-ins turn intentions into visible progress.</p></div>
+<div class="system">
+<div class="system-card"><h3>Daily · Stay connected</h3><ul><li>Check in with my buddy.</li><li>Share what I completed and where I struggled.</li><li>Be honest rather than trying to look perfect.</li><li>Choose a realistic next step for tomorrow.</li></ul></div>
+<div class="system-card"><h3>Weekly · Review and adjust</h3><ul><li>Review progress across all five areas.</li><li>Identify one win and one challenge.</li><li>Notice what needs to change.</li><li>Set realistic priorities for the next week.</li></ul></div>
+</div>
+<div class="system-card" style="margin-top:16px"><h3>Measure actions, reflect on the rest</h3><p style="color:var(--muted);margin:0">For countable goals, use completed actions divided by planned actions. For qualities such as resilience, self-awareness, or meaning, add a short reflection rather than forcing everything into a number.</p><div class="formula">Progress (%) = (Completed actions ÷ Planned actions) × 100</div></div>
+</section>
+
+<section class="closing">
+<div class="eyebrow">THE COMMITMENT</div>
+<h2>Progress over perfection.<br>Intention over autopilot.</h2>
+<p>At the end of these 90 days, success will not only be what I have achieved. It will also be what I have learned, how I have changed, the skills I have built, and the people I have encouraged along the way.</p>
+</section>
+<footer class="footer"><span>ONE GAME, LIVED ON PURPOSE · 2026–2027</span><span>A living plan — review it, adapt it, keep showing up.</span></footer>
+</div>
+</body>
+</html>
